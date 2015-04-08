@@ -1,5 +1,5 @@
-# Ein neues Inventar erstellen
-  `Inventory inv = new Inventory(9, "§aTest"); //Erstelle ein neues Inventar
+# Ein neues Inventar erstellen:
+  `             Inventory inv = new Inventory(9, "§aTest"); //Erstelle ein neues Inventar
 		
 		ItemStack is = new ItemStack(Material.DIAMOND) { //Erstelle einen neuen Itemstack.
 			@Override
@@ -16,4 +16,5 @@
 		inv.setItem(2, is);
 		//...
 		
-		p.closeInventory(); //Schließt das Inventar wieder.`
+		p.closeInventory(); //Schließt das Inventar wieder.
+`
