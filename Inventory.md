@@ -1,5 +1,5 @@
 # Ein neues Inventar erstellen:
-  `             Inventory inv = new Inventory(9, "§aTest"); //Erstelle ein neues Inventar
+  `             Inventory inv = new Inventory(9, '§aTest'); //Erstelle ein neues Inventar
 		
 		ItemStack is = new ItemStack(Material.DIAMOND) { //Erstelle einen neuen Itemstack.
 			@Override
