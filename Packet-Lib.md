@@ -41,17 +41,15 @@ public class PacketPlayOutEntityEffect extends Packet {
 //define the variable who will read/write to the packet
 
 //Constructor for costum usage. If you want to send tge packet
-	public PacketPlayOutEntityEffect(int entity, int effect, int amplifier, int duration, boolean hidden) {
-		this();
-		this.entity = entity;
+	public PacketPlayOutEntityEffect(int entity, int effect, int amplifier, int duration, boolean hidden) {		this.entity = entity;
 		this.effect = effect;
 		this.amplifier = amplifier;
 		this.duration = duration;
 		this.hidden = hidden;
 	}
 
-	public PacketPlayOutEntityEffect() {
-		super(0x1D); //transfare the packet id to the super class. (Needed!)
+	public PacketPlayOutEntityEffect() { //But this can also be omitted
+		super(); //Default constructor. This constructor is executed when a packet is not created by an API/Lib
 	}
 
 	@Override //Read the packet data. List of packets and the data can you find here: http://wiki.vg/Protocol
