@@ -10,3 +10,4 @@ Futures:
 - Costum Skin (coming soon)
 - NBTTag Lib
 - DataWatcher Lib
+- Scroling Text Lib
