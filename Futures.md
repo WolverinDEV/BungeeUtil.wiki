@@ -1,0 +1,11 @@
+Futures:
+- PacketLib
+- YMLConfiguration (like Bukkit)
+- Scoreboards
+- NPC Lib
+- Inventory API
+- Inventory animation lib
+- JSON (org.json)
+- Skin Lib
+- Costum Skin (coming soon)
+- NBTTag Lib
