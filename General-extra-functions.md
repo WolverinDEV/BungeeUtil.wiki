@@ -17,7 +17,7 @@ The class ProxiedPlayer is castable to the Player class.<br>
 ```java
 Location loc = player.getLocation();
 //get the player location
-player.playEffect(SoundEffect.MOB_BAT_DEATH, loc, 50F);
+player.playSound(SoundEffect.getEffect("block.anvil.land"),SoundCategory.MASTER, loc , 1F, 0);
 //play the effect. First argument is the Sound.
 //Second argument is the location wehere the sound plays.
 //Third argument is the volume of the sound.
