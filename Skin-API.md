@@ -1,16 +1,15 @@
 ```java
-
-		Skin skin = SkinFactory.getSkin("WolerinDEV"); //Loading a Skin from Mojang
-		//Costumize your skin with this methods:
-		skin.setCape(url);
-		skin.setProfileName(name);
-		skin.setPublic(flag);
-		skin.setSignatureRequired(flag);
-		skin.setSkin(url); //Skin URL
-		skin.setUUID(id);
+Skin skin = SkinFactory.getSkin("WolerinDEV"); //Loading a Skin from a Minecraft username
+//Customize your skin with these methods
+skin.setCape(url);
+skin.setProfileName(name);
+skin.setPublic(flag);
+skin.setSignatureRequired(flag);
+skin.setSkin(url); //Skin URL
+skin.setUUID(id);
 		
-		//Applay you skin to a game profile
-		skin.applay(profile)
-		//or build a profile from the skin
-		skin.toGameProfile()
+//Apply you skin to a game profile
+skin.apply(profile)
+//or build a profile from the skin
+skin.toGameProfile()
 ```
