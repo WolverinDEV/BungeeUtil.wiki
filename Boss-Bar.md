@@ -1,5 +1,5 @@
 ```java
-Player player = null;
+Player player = ...
 BossBarManager manager = player.getBossBarManager(); //Getting manager instance
 
 BossBar bar = manager.createNewBossBar(); //Creating a new bar instance
