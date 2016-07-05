@@ -1,23 +1,23 @@
 ```java
 Player player = null;
-	BossBarManager manager = player.getBossBarManager();
+BossBarManager manager = player.getBossBarManager(); //Getting manager instance
+
+BossBar bar = manager.createNewBossBar(); //Creating a new bar instance
+bar.setColor(BarColor.RED); //Setting the bar color
+bar.setDivision(BarDivision.NO_DIVISION); //Removing the divisions
+bar.setHealth(0.75F); //Setting the health
+bar.setMessage(ChatSerializer.fromMessage("§aHello world")); //Set the bar message
 	
-	BossBar bar = manager.createNewBossBar(); //Creating a new bar
-	bar.setColor(BarColor.RED); //Setting the bar color
-	bar.setDivision(BarDivision.NO_DIVISION); //Removing the divisions
-	bar.setHealth(0.75F); //seting the health
-	bar.setMessage(ChatSerializer.fromMessage("§aHello world")); //set the bar message
+bar.display(); //Display the bar
+bar.hide(); //Hide the bar
 	
-	bar.display(); //Display the bar
-	bar.hide(); //hide the bar
+UUID barUUID = bar.getUuid(); //Get the bar uuid
 	
-	UUID barUUID = bar.getUuid(); //Get the bar uuid
+bar = manager.getBossBar(barUUID); //Get bar from uuid
 	
-	bar = manager.getBossBar(barUUID); //get bar from uuid
+manager.deleteBossBar(bar); //Delete a bar
 	
-	manager.deleteBossBar(bar); //remove the bar
+manager.getActiveBossBars(); //Getting all visible bars
 	
-	manager.getActiveBossBars(); //Getting all visiable bars
-	
-	manager.getAllBossBars(); //Getting all bars
+manager.getAllBossBars(); //Getting all bars
 ```
