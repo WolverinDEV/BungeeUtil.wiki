@@ -12,7 +12,7 @@ PacketLib.addHandler(new PacketHandler<PacketPlayOutChat /* NOTHING OR "Packet" 
    }
 });
 ```
-###Attantion:
+###Attention:
 At the moment you onley can register a Listener after the class PacketHandler has succsessful loaded. This bug wil fixed in the future. If you register the Listener in the onEnable Methode you must register the listener with a one second delay.
 
 ##Insert your own packet
@@ -24,14 +24,14 @@ Packet.registerPacket(Protocol.TO_CLIENT, Direction, 1, <PacketClass>.class); //
 //Fourth argument is the packet serelizer class.
 ```
 
-Crate a packet serelizer class for the packet 0x1D (PacketPlayOutEntityEffect)
+Crate a packet serializer class for the packet 0x1D (PacketPlayOutEntityEffect)
 ```java
 import dev.wolveringer.BungeeUtil.ClientVersion.BigClientVersion;
 import dev.wolveringer.BungeeUtil.packets.Abstract.PacketPlayOut;
 import dev.wolveringer.packet.PacketDataSerializer;
 
 public class PacketPlayOutEntityEffect extends Packet {
-//Create the class to serelize the packet.
+//Create the class to serialize the packet.
 
 	int entity;
 	int effect;
