@@ -33,6 +33,9 @@ pom.yml:
 
 if you want to enable BungeeUtil
 ```
+if(BungeeUtil.getInstance() == null)
+	BungeeUtil.createInstance(<Plugin>);//Create a BungeeUtil instance
+
 if(!BungeeUtil.getInstance().isInjected()){ //Test if BungeeUtils isnt injected
 	switch (BungeeUtil.getInstance().inject()) { //Inject BungeeUtils
 	case 0: //Successsfull injected
