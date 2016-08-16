@@ -1,5 +1,5 @@
 ```java
-Player player = ...
+Player player = (Player) BungeeCord.getInstance().getPlayer("WolverinDEV");
 BossBarManager manager = player.getBossBarManager(); //Getting manager instance
 
 BossBar bar = manager.createNewBossBar(); //Creating a new bar instance
