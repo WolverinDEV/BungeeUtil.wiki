@@ -1,4 +1,4 @@
-pom.yml:
+pom.xml:
 ```
 <build>
 	<plugins>
