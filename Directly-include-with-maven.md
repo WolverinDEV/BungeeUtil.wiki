@@ -1,4 +1,4 @@
-pom.xml:
+pom.yml:
 ```
 <build>
 	<plugins>
@@ -39,14 +39,13 @@ if(BungeeUtil.getInstance() == null)
 if(!BungeeUtil.getInstance().isInjected()){ //Test if BungeeUtils isnt injected
 	switch (BungeeUtil.getInstance().inject()) { //Inject BungeeUtils
 	case 0: //Successsfull injected
-		break;
 	case 1: //An error happend while injecting
 		System.exit(-1);
 		break;
 	case -1: //BungeeUtils must inject
 		break;
 	default:
-		break;
+		return;
 	}
 }
 BungeeUtil.getInstance().load(); //Loading BungeeUtils
