@@ -38,13 +38,13 @@ if(BungeeUtil.getInstance() == null)
 
 if(!BungeeUtil.getInstance().isInjected()){ //Test if BungeeUtils isnt injected
 	switch (BungeeUtil.getInstance().inject()) { //Inject BungeeUtils
-	case 0: //Successsfull injected
-	case 1: //An error happend while injecting
+	case 0: //Successsfull injected Need a restart!
+	case 1: //An error happend while injecting. Try again after restart
 		System.exit(-1);
 		break;
-	case -1: //BungeeUtils must inject
+	case -1: //BungeeUtils musnt inject
 		break;
-	default:
+	default: //Mistake? Possible codes only -1|0|1
 		return;
 	}
 }
