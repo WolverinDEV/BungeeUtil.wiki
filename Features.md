@@ -7,7 +7,6 @@ Futures:
 - Inventory animation lib
 - JSON (org.json)
 - Skin Lib
-- Costum Skin (coming soon)
 - NBTTag Lib
 - DataWatcher Lib
 - Scroling Text Lib
