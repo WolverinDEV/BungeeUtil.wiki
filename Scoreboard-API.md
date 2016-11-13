@@ -1,4 +1,4 @@
-This is just like the Bukkit API, some things have been changed but they are very straightforward
+This is just like the Bukkit API, but with some little changes. Nothing to worry about.
 ```
 Player player = ...;
 Scoreboard board = player.getScoreboard();
