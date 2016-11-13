@@ -1,5 +1,6 @@
 ```java
 Skin skin = SkinFactory.getSkin("WolerinDEV"); //Loading a Skin from a Minecraft username
+
 //Customize your skin with these methods
 skin.setCape(url);
 skin.setProfileName(name);
