@@ -1,5 +1,5 @@
 # How to create an Inventory?
-When I say "Inventory Menu", I mean, a custom inventory, with custom items. Diffirent things happen, when diffirent items are clicked. This tutorial covers creating a inventory, using the inventory click event, and assigning items.
+When I say "Inventory Menu", I mean, a custom inventory, with custom items. Different things can happen when items are clicked. This tutorial covers creating a inventory, using the inventory click event, and assigning items.
 
 ## Part 1: Creating a inventory.<br>
 I am going to create a inventory, name "My custom Inventory", and have it have 9 slots.<br>
@@ -14,7 +14,7 @@ Inventory inv = new Inventory(9, "My custom Inventory!");
 inv.setItem(0, new ItemStack(Material.WOOL,1){
   @Override
   public void click(Click click) {
-     //This methode will running the the item will be clicked. (Async)
+     //This method will be executed when the player clicks the item (Async)
   }
 });
 //The ItemStack constructor parameters are like the Bukkit parameters.
@@ -24,7 +24,7 @@ inv.setItem(0, new ItemStack(Material.WOOL,1){
 ## Part 3: Open the Inventory<br>
 ```java
 Player player = (Player) BungeeCord.getInstance().getPlayer("WolverinDEV");
-//Get the player who will see the inventory. ProxiedPlayer is castable to Player!
+//Get the player who will see the inventory. ProxiedPlayer can be cast to Player!
 
 player.openInventory(inv);
 //Open the inventory.
