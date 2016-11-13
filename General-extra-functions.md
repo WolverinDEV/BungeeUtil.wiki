@@ -8,8 +8,8 @@ The class ProxiedPlayer can be casted to the Player class.<br>
 ## General functions<br>
 - Play a Minecraft sound
 - Perform commands
-- Send packets to players
-- Send packet to a server
+- Send packets to a player
+- Send packets to a server
 - Create/edit the scoreboard
 
 
