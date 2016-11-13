@@ -31,23 +31,23 @@ pom.xml:
 </dependencies>
 ```
 
-if you want to enable BungeeUtil
+Hook to BungeeUtil from your plugin
 ```
 if(BungeeUtil.getInstance() == null)
 	BungeeUtil.createInstance(<Plugin>);//Create a BungeeUtil instance
 
 if(!BungeeUtil.getInstance().isInjected()){ //Test if BungeeUtils isnt injected
 	switch (BungeeUtil.getInstance().inject()) { //Inject BungeeUtils
-	case 0: //Successsfull injected Need a restart!
-	case 1: //An error happend while injecting. Try again after restart
+	case 0: //Successfully injected Need a restart!
+	case 1: //An error happened while injecting. Try again after restart
 		System.exit(-1);
 		break;
-	case -1: //BungeeUtils musnt inject
+	case -1: //BungeeUtils mustn't be injected
 		break;
-	default: //Mistake? Possible codes only -1|0|1
+	default: //Not possible, only 0, 1 or -1 can be the returned integer
 		return;
 	}
 }
-BungeeUtil.getInstance().load(); //Loading BungeeUtils
-//Here you can setup your stuff
+BungeeUtil.getInstance().load(); //Finally loading BungeeUtil
+//Here you do your stuff
 ```
