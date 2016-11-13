@@ -13,7 +13,7 @@ PacketLib.addHandler(new PacketHandler<PacketPlayOutChat>() {
 });
 ```
 
-At the moment you can only register a Listener after the class PacketHandler has successfully loaded. This bug will be fixed in the future. If you register the Listener in the onEnable method you must register the listener delayed by one second.
+WARNING: At the moment you can only register a Listener after the class PacketHandler has successfully loaded. This bug will be fixed in the future. If you register the Listener in the onEnable method you must register the listener delayed by one second.
 
 ## Insert your own packet
 ```java
