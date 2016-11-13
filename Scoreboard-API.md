@@ -1,5 +1,6 @@
+This is just like the Bukkit API, some things have been changed but they are very straightforward
 ```
-Player player;
+Player player = ...;
 Scoreboard board = player.getScoreboard();
-//Use the Scoreboard api as same as the Bukkit API ;). Some thinks changed but i think you will handle it.
+//Do your stuff
 ```
