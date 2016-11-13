@@ -49,5 +49,5 @@ if(!BungeeUtil.getInstance().isInjected()){ //Test if BungeeUtils isnt injected
 	}
 }
 BungeeUtil.getInstance().load(); //Finally loading BungeeUtil
-//Here you do your stuff
+//Here you can do your stuff
 ```
