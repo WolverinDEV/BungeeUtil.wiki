@@ -21,6 +21,5 @@ npc.getEquipment().setItemInHand(new dev.wolveringer.BungeeUtil.item.Item(Materi
 npc.getEquipment().setHelmet(new dev.wolveringer.BungeeUtil.item.Item(Material.LEATHER_HELMET)); //Set the helmet
 
 Player player = ...
-npc.setVisible(player, true); 
-//If the second argument is false then the NPC won't be visible to the player.
+npc.setVisible(player, true); //If the second argument is false then the NPC won't be visible to the player.
 ```
