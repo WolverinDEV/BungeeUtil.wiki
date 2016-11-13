@@ -1,4 +1,4 @@
-pom.xml:
+## Maven (pom.xml)
 ```
 <build>
 	<plugins>
@@ -31,7 +31,7 @@ pom.xml:
 </dependencies>
 ```
 
-Hook to BungeeUtil from your plugin
+## Hook to BungeeUtil from your plugin
 ```
 if(BungeeUtil.getInstance() == null)
 	BungeeUtil.createInstance(<Plugin>);//Create a BungeeUtil instance
