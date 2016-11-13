@@ -7,9 +7,9 @@ The class ProxiedPlayer can be casted to the Player class.<br>
 
 ## General functions<br>
 - Play a Minecraft sound
-- Perform command
-- Send a packet
-- Send packet to server
+- Perform commands
+- Send packets to players
+- Send packet to a server
 - Create/edit the scoreboard
 
 
@@ -63,7 +63,7 @@ Available packets:
 - PacketPlayOutPlayerInfo
 - PacketPlayOutScoreboardTeam
 
-## Send packet to the server
+## Send packet to a server
 ```java
 //Send the server over the player a custompacket. Available packets are listed below.
 player.sendPacketToServer(PacketPlayIn packet);
