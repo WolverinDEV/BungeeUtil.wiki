@@ -3,7 +3,7 @@ To use these features at first you must get a Player instance:<br>
 ```java
 Player player = (Player) BungeeCord.getInstance().getPlayer("<name>");
 ```
-The class ProxiedPlayer can be casted to the Player class.<br>
+The class ProxiedPlayer can be cast to the Player class.<br>
 
 ## General functions<br>
 - Play a Minecraft sound
