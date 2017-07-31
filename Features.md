@@ -1,4 +1,4 @@
-Futures:
+Features:
 - PacketLib
 - YMLConfiguration (like Bukkit)
 - Scoreboards
